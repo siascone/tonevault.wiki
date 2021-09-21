@@ -4,7 +4,7 @@ Welcome to the Tonevault wiki!
 
 - [MVP List](MVP-List)
 - [Database Schema](Database-Schema)
-- [Sample State]()
+- [Sample State](Sample-State)
 - [Backend Routes]()
 - [Frontend Routes]()
 
