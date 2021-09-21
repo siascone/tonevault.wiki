@@ -6,7 +6,7 @@
 
 ### `users`
 - `GET /api/users` - returns user information for user profile
-- `POST /api/users - sings up a new user
+- `POST /api/users` - sings up a new user
 
 ### `tracks`
 - `GET /api/tracks` - returns relevant tracks
