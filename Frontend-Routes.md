@@ -1,0 +1,16 @@
+- `/`
+  - `Splash`
+- `/login`
+  - `sessionForm`
+- `/signup`
+  - `sessionForm`
+- `/users/:userId`
+  - `ProfileComponent
+  - `TrackIndex`
+    - `TrackIndexItem`
+- `tracks/new`
+  - `TrackForm`
+- `tracks/:trackId`
+  - TrackShow
+- `tracks/:trackId/edit`
+  - TrackForm
