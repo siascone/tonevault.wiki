@@ -5,12 +5,12 @@
 - `/signup`
   - `sessionForm`
 - `/users/:userId`
-  - `ProfileComponent
+  - `ProfileComponent`
   - `TrackIndex`
     - `TrackIndexItem`
 - `tracks/new`
   - `TrackForm`
 - `tracks/:trackId`
-  - TrackShow
+  - `TrackShow`
 - `tracks/:trackId/edit`
-  - TrackForm
+  - `TrackForm`
