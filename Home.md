@@ -1,4 +1,4 @@
-Welcome to the Tonevault wiki!
+Welcome to the Tonevault wiki! [Tonevault](http://tonevault.herokuapp.com/#/)
 
 ## Tonevault Design Documents
 
